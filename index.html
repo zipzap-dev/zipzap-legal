@@ -118,12 +118,15 @@
           <li><strong>Vos messages avec les établissements</strong> : le texte que vous écrivez (et celui de l'établissement)
           dans une conversation, les dates et l'état de lecture, ainsi que les demandes de devis échangées dans la
           conversation. Ils sont visibles de vous et des membres de l'équipe de l'établissement habilités à la messagerie.
+          L'équipe de Zipzap peut aussi les consulter, uniquement pour la modération (signalement, abus) et le support ;
+          chacun de ces accès est enregistré (qui, quelle conversation, quand, jamais le contenu) et conservé 24 mois.
           Un filtre automatique de contenu analyse les messages pour limiter les abus (coordonnées, propos inappropriés) ;
           les textes détectés ou signalés sont conservés dans un journal de modération.</li>
           <li><strong>Vos avis, favoris et panier.</strong></li>
           <li><strong>Vos notifications</strong> : un identifiant de notification propre à votre appareil, pour vous envoyer
-          le rappel de vos réservations et pour vous prévenir d'un nouveau message si vous l'avez accepté. Un début du message
-          (une centaine de caractères) peut s'afficher sur l'écran verrouillé de votre appareil.</li>
+          le rappel de vos réservations et pour vous prévenir d'un nouveau message si vous l'avez accepté. La notification
+          d'un message n'affiche que le nom de l'établissement et « Nouveau message » : le texte de votre conversation n'apparaît
+          jamais sur l'écran verrouillé et ne passe pas par le service de notifications.</li>
           <li><strong>Votre position approximative</strong>, uniquement si vous l'autorisez, pour afficher la météo locale
           et vous situer sur la carte. Elle n'est pas enregistrée dans votre compte.</li>
           <li><strong>Données de connexion</strong> : adresse IP et type d'appareil des sessions ouvertes (sécurité du compte).</li>
@@ -184,7 +187,7 @@
           <li><strong>Cloudflare</strong> : acheminement du trafic et stockage des images.</li>
           <li><strong>Resend</strong> : envoi des e-mails (codes de vérification, confirmations, rappel à l'équipe d'un
           établissement quand un message n'a pas été lu ; ce rappel ne contient jamais le texte du message).</li>
-          <li><strong>Expo</strong> : acheminement des notifications (le début d'un message y transite pour être affiché).</li>
+          <li><strong>Expo</strong> : acheminement des notifications (nom de l'établissement et mention « Nouveau message », jamais le texte du message).</li>
           <li><strong>PostHog</strong> : mesure d'usage, avec votre accord.</li>
           <li><strong>Sentry</strong> : rapports d'erreurs.</li>
           <li><strong>Open-Meteo</strong> et <strong>Mapbox</strong> : météo et cartographie.</li>
