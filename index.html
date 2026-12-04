@@ -98,7 +98,7 @@
     <main>
       <nav><a href="./">Politique de confidentialité</a><a href="cgu.html">Conditions d'utilisation</a><a href="mentions.html">Mentions légales</a></nav>
       <h1>Politique de confidentialité – Zipzap</h1>
-      <p class="updated">Dernière mise à jour : 30 octobre 2026</p>
+      <p class="updated">Dernière mise à jour : 4 décembre 2026</p>
 
       <section>
         <h2>Qui est responsable de vos données</h2>
@@ -115,9 +115,15 @@
           ou identifiant Apple / Google si vous vous connectez ainsi, langue de l'application.</li>
           <li><strong>Vos réservations, commandes et demandes de devis</strong> : nom, e-mail, téléphone, note laissée à
           l'établissement, adresse de livraison pour une commande à livrer. Elles sont transmises à l'établissement concerné.</li>
+          <li><strong>Vos messages avec les établissements</strong> : le texte que vous écrivez (et celui de l'établissement)
+          dans une conversation, les dates et l'état de lecture, ainsi que les demandes de devis échangées dans la
+          conversation. Ils sont visibles de vous et des membres de l'équipe de l'établissement habilités à la messagerie.
+          Un filtre automatique de contenu analyse les messages pour limiter les abus (coordonnées, propos inappropriés) ;
+          les textes détectés ou signalés sont conservés dans un journal de modération.</li>
           <li><strong>Vos avis, favoris et panier.</strong></li>
           <li><strong>Vos notifications</strong> : un identifiant de notification propre à votre appareil, pour vous envoyer
-          le rappel de vos réservations si vous l'avez accepté.</li>
+          le rappel de vos réservations et pour vous prévenir d'un nouveau message si vous l'avez accepté. Un début du message
+          (une centaine de caractères) peut s'afficher sur l'écran verrouillé de votre appareil.</li>
           <li><strong>Votre position approximative</strong>, uniquement si vous l'autorisez, pour afficher la météo locale
           et vous situer sur la carte. Elle n'est pas enregistrée dans votre compte.</li>
           <li><strong>Données de connexion</strong> : adresse IP et type d'appareil des sessions ouvertes (sécurité du compte).</li>
@@ -136,6 +142,9 @@
           une commande ou un devis, envoyer les e-mails et rappels liés) : nécessaire à l'exécution du service que vous demandez.</li>
           <li><strong>Sécuriser le service</strong> (connexions, prévention des abus) : intérêt légitime de Zipzap.</li>
           <li><strong>Mesurer l'usage de l'application</strong> pour l'améliorer : votre consentement, que vous pouvez retirer à tout moment.</li>
+          <li><strong>Vous faire échanger avec un établissement</strong> (messagerie, notification d'un nouveau message,
+          rappel envoyé à l'équipe de l'établissement si un message reste sans réponse) : nécessaire à l'exécution du service.
+          Le filtre de contenu et la modération reposent sur l'intérêt légitime de Zipzap (prévention des abus).</li>
           <li><strong>Vous prévenir de vos réservations par notification</strong> : votre autorisation sur l'appareil.</li>
         </ul>
         <p>Nous ne vendons pas vos données et ne les utilisons pas pour de la publicité ciblée.</p>
@@ -145,9 +154,12 @@
         <h2>Combien de temps nous les gardons</h2>
         <ul>
           <li><strong>Compte</strong> : tant qu'il existe. Si vous le supprimez (Profil, « Supprimer mon compte »), votre profil,
-          vos favoris, votre panier, vos avis et vos sessions sont supprimés, et vos réservations passent à l'état anonyme :
-          votre nom, e-mail, téléphone et vos notes en sont effacés. Vos demandes de devis sont supprimées.</li>
+          vos favoris, votre panier, vos avis et vos sessions sont supprimés, et vos réservations et commandes passent à l'état anonyme :
+          votre nom, e-mail, téléphone, adresse de livraison et vos notes en sont effacés. Vos demandes de devis sont supprimées.
+          Vos messages perdent leur texte et leur auteur : l'établissement voit seulement « message supprimé ».</li>
           <li><strong>Réservations et commandes</strong> : coordonnées effacées automatiquement 12 mois après leur création.</li>
+          <li><strong>Messages</strong> : 24 mois après le dernier message d'une conversation, puis la conversation est
+          supprimée. Le journal de modération du filtre de contenu : 90 jours.</li>
           <li><strong>Demandes de devis</strong> : supprimées 12 mois après leur dernière mise à jour.</li>
           <li><strong>Fiche client d'un établissement</strong> : effacée 12 mois après votre dernière réservation chez lui.</li>
           <li><strong>Adresses IP des sessions</strong> : 12 mois.</li>
@@ -170,8 +182,9 @@
         <ul>
           <li><strong>Hetzner</strong> : hébergement du serveur et de la base de données.</li>
           <li><strong>Cloudflare</strong> : acheminement du trafic et stockage des images.</li>
-          <li><strong>Resend</strong> : envoi des e-mails (codes de vérification, confirmations).</li>
-          <li><strong>Expo</strong> : acheminement des notifications.</li>
+          <li><strong>Resend</strong> : envoi des e-mails (codes de vérification, confirmations, rappel à l'équipe d'un
+          établissement quand un message n'a pas été lu ; ce rappel ne contient jamais le texte du message).</li>
+          <li><strong>Expo</strong> : acheminement des notifications (le début d'un message y transite pour être affiché).</li>
           <li><strong>PostHog</strong> : mesure d'usage, avec votre accord.</li>
           <li><strong>Sentry</strong> : rapports d'erreurs.</li>
           <li><strong>Open-Meteo</strong> et <strong>Mapbox</strong> : météo et cartographie.</li>
