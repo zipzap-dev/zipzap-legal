@@ -98,7 +98,7 @@
     <main>
       <nav><a href="./">Politique de confidentialité</a><a href="cgu.html">Conditions d'utilisation</a><a href="mentions.html">Mentions légales</a></nav>
       <h1>Politique de confidentialité – Zipzap</h1>
-      <p class="updated">Dernière mise à jour : 25 décembre 2026</p>
+      <p class="updated">Dernière mise à jour : 27 décembre 2026</p>
 
       <section>
         <h2>Qui est responsable de vos données</h2>
@@ -133,6 +133,12 @@
           le rappel de vos réservations et pour vous prévenir d'un nouveau message si vous l'avez accepté. La notification
           d'un message n'affiche que le nom de l'établissement et « Nouveau message » : le texte de votre conversation n'apparaît
           jamais sur l'écran verrouillé et ne passe pas par le service de notifications.</li>
+          <li><strong>Les Live Activities sur iPhone</strong> (Dynamic Island et écran verrouillé) : pour suivre une réservation
+          du jour, l'app peut afficher une activité avec le nom de l'offre et de l'établissement, la commune et l'heure. Pour
+          la mettre à jour quand l'app est fermée, nous enregistrons deux jetons techniques fournis par iOS, rattachés à votre
+          compte : l'un pour cette activité, l'autre pour en démarrer une sur l'appareil. L'établissement peut y faire figurer
+          un retard, un nouveau point de rendez-vous ou un court message (120 caractères) ; ce texte passe par le service
+          d'Apple décrit plus bas. Vous pouvez désactiver l'affichage dans les réglages de l'app ou d'iOS.</li>
           <li><strong>Votre position approximative</strong>, uniquement si vous l'autorisez, pour afficher la météo locale
           et vous situer sur la carte. Elle n'est pas enregistrée dans votre compte.</li>
           <li><strong>Données de connexion</strong> : adresse IP et type d'appareil des sessions ouvertes (sécurité du compte).</li>
@@ -167,6 +173,9 @@
           présentent leurs activités, sachent combien leur fiche est consultée : intérêt légitime de Zipzap et des établissements
           partenaires. Ces totaux ne permettent d'identifier personne.</li>
           <li><strong>Vous prévenir de vos réservations par notification</strong> : votre autorisation sur l'appareil.</li>
+          <li><strong>Mettre à jour la Live Activity de votre réservation</strong> (confirmation, retard, point de rendez-vous,
+          message de l'établissement, annulation) : nécessaire à l'exécution de la réservation que vous avez faite, et soumis
+          à votre autorisation sur l'iPhone.</li>
         </ul>
         <p>Nous ne vendons pas vos données et ne les utilisons pas pour de la publicité ciblée.</p>
       </section>
@@ -189,6 +198,10 @@
           supprimés dès le lendemain de leur expiration.</li>
           <li><strong>Identifiant de notification de votre appareil</strong> : supprimé quand vous vous déconnectez ou
           désactivez les notifications, et dans tous les cas après 12 mois sans ouverture de l'application.</li>
+          <li><strong>Jetons des Live Activities</strong> : le jeton d'une activité est effacé à la fin de l'activité, à
+          l'annulation ou à la suppression de la réservation, à la suppression du compte, et au plus tard 2 jours après son
+          dernier enregistrement. Le jeton de démarrage de votre appareil est gardé tant que l'appareil est connecté à votre
+          compte (5 appareils au plus) ; il est effacé à votre déconnexion ou si vous désactivez la fonction.</li>
           <li><strong>Journal des actions des professionnels</strong> : 24 mois.</li>
           <li><strong>Totaux de consultations des fiches</strong> : conservés sous forme de totaux par jour. Comme ils ne sont
           liés à aucune personne, ils ne sont pas effacés avec un compte.</li>
@@ -235,6 +248,10 @@
           <li><strong>Resend</strong> : envoi des e-mails (codes de vérification, confirmations, rappel à l'équipe d'un
           établissement quand un message n'a pas été lu ; ce rappel ne contient jamais le texte du message).</li>
           <li><strong>Expo</strong> : acheminement des notifications (nom de l'établissement et mention « Nouveau message », jamais le texte du message).</li>
+          <li><strong>Apple</strong> : acheminement des Live Activities (service de notifications d'Apple). Il reçoit le jeton
+          de l'activité et le contenu affiché (offre, établissement, heure, texte court de l'établissement). Il ne reçoit ni
+          votre e-mail ni votre téléphone ; les établissements ont pour consigne de ne mettre aucune information sur le
+          client dans ce texte. Apple est établi hors de l'Union européenne.</li>
           <li><strong>Anthropic</strong> : intelligence artificielle Claude, pour la modération, la traduction et l'import de
           carte décrits plus haut.</li>
           <li><strong>PostHog</strong> : mesure d'usage, avec votre accord.</li>
